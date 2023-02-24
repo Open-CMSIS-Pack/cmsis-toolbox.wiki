@@ -1,0 +1,28 @@
+This is the sequence of steps to be followed for creating a new version of the CMSIS-Toolbox:
+
+1. Create the `cbuild` release by setting the tag `v<version>` and writing the change log:
+https://github.com/Open-CMSIS-Pack/cbuild/releases/new
+
+2. Update `projmgr` sources (create a PR and get it reviewed and approved):
+- Update versions in yml [schemas](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/projmgr/schemas) and [templates](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/projmgr/templates)
+
+3. Create the `projmgr` release by setting the tag `tools/projmgr/<version>` and writing the change log:
+https://github.com/Open-CMSIS-Pack/devtools/releases/new
+
+4. Create a tag for yml schemas in the format `schemas/projmgr/<version>`, for example by updating the previous `projmgr` release in GitHub and adding a tag.
+
+5. Update `buildmgr` sources (create a PR and get it reviewed and approved):
+- Update `cpackget_version`, `cbuild_version`, `csolution_version` in the [create_installer](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/buildmgr/cbuildgen/installer/create_installer.sh) and [make_deb](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/buildmgr/cbuildgen/installer/make_deb) scripts.
+
+- Update `Revision History` in [doxygen sources](https://github.com/Open-CMSIS-Pack/devtools/blob/main/tools/buildmgr/docs/doxygen/Build/src/General.txt).
+
+6. Create the `buildmgr` release by setting the tag `tools/buildmgr/<version>` and writing the change log:
+https://github.com/Open-CMSIS-Pack/devtools/releases/new
+
+7. Update `cmsis-toolbox` sources (create a PR and get it reviewed and approved):
+- Update tag versions of every tool in 'Download <tool> release asset' jobs in [toolbox.yml](https://github.com/Open-CMSIS-Pack/cmsis-toolbox/blob/main/.github/workflows/toolbox.yml)
+- Update the status of development areas [Implementation Progress](https://github.com/Open-CMSIS-Pack/cmsis-toolbox/blob/main/docs/progress.md).
+
+8. Create the `cmsis-toolbox` release by setting the tag `<version>` and writing the change log:
+https://github.com/Open-CMSIS-Pack/cmsis-toolbox/releases/new
+
