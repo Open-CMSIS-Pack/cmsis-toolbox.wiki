@@ -4,7 +4,7 @@ This is the sequence of steps to be followed for creating a new version of the C
 https://github.com/Open-CMSIS-Pack/cbuild/releases/new
 
 2. Update `projmgr` sources (create a PR and get it reviewed and approved):
-- Update versions in yml [schemas](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/projmgr/schemas) and [templates](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/projmgr/templates)
+- Update versions in yml [schemas](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/projmgr/schemas)
 
 3. Create the `projmgr` release by setting the tag `tools/projmgr/<version>` and writing the change log:
 https://github.com/Open-CMSIS-Pack/devtools/releases/new
