@@ -12,7 +12,7 @@ https://github.com/Open-CMSIS-Pack/devtools/releases/new
 4. Create a tag for yml schemas in the format `schemas/projmgr/<version>`, for example by updating the previous `projmgr` release in GitHub and adding a tag.
 
 5. Update `buildmgr` sources (create a PR and get it reviewed and approved):
-- Update `cpackget_version`, `cbuild_version`, `csolution_version` in the [create_installer](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/buildmgr/cbuildgen/installer/create_installer.sh) and [make_deb](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/buildmgr/cbuildgen/installer/make_deb) scripts.
+- Update `cpackget_version`, `cbuild_version`, `csolution_version`, `cbridge_version` in the [create_installer](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/buildmgr/cbuildgen/installer/create_installer.sh) and [make_deb](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/buildmgr/cbuildgen/installer/make_deb) scripts.
 
 - Update `Revision History` in [doxygen sources](https://github.com/Open-CMSIS-Pack/devtools/blob/main/tools/buildmgr/docs/doxygen/Build/src/General.txt).
 
