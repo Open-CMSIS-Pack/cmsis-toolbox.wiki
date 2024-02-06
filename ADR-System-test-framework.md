@@ -20,9 +20,9 @@ The end-to-end (E2E) tests developed using a decided framework aim to validate t
 
 ## Basic expectation from the framework
 
-- Access to system env variables
-- Flexibility to run EXEs, capture return code, stdout, stderr
-- Golden file comparison
+- Access to system env
+- Flexibility to trigger EXEs, capture return code, stdout, stderr
+- Detailed logs & reporting
 - Generates HTML report
 
 ## Comparison
