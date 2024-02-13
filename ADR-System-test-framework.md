@@ -27,7 +27,7 @@ The end-to-end (E2E) tests developed using a decided framework aim to validate t
 
 ## Comparison
 
-| Sr. No |  key points  |GoogleTest | PyTest | RobotTest |
+| Sr. No |  key points  |[GoogleTest](https://google.github.io/googletest/) | [PyTest](https://docs.pytest.org/en/8.0.x/) | [RobotTest](https://robotframework.org/) |
 | :----- |:-- |:--------- | :----- | :-------- |
 |1|Language Support|C++|python|keyword/macro based (backed by python)|
 |2|Debug|yes|yes|debug with prints or logs|
