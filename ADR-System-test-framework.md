@@ -46,6 +46,6 @@ The end-to-end (E2E) tests developed using a decided framework aim to validate t
 - cbuildgen has test related to cpackget. Should these tests also be migrated?\
 `No, Due to historical reasons, these tests were added in cbuildgen. The tool-specific test should already be implemented close to cpackget code`
 
-## Design Decision
+## Design Decision Proposed
 
 It was determined that the `robot test` would be the optimal choice. This option requires no language-specific learning and offers a more user-friendly reporting mechanism. Additionally, the robot library boasts extensive support and numerous prebuilt keywords.
