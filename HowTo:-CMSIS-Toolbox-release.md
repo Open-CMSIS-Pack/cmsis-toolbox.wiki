@@ -21,7 +21,6 @@ https://github.com/Open-CMSIS-Pack/devtools/releases/new
 
 7. Update `cmsis-toolbox` sources (create a PR and get it reviewed and approved):
 - Update tag versions of every tool in 'Download \<tool> release asset' jobs and download URL of [PACK.xsd](https://github.com/Open-CMSIS-Pack/Open-CMSIS-Pack-Spec/tags) in [toolbox.yml](https://github.com/Open-CMSIS-Pack/cmsis-toolbox/blob/main/.github/workflows/toolbox.yml)
-- Update the status of development areas [Implementation Progress](https://github.com/Open-CMSIS-Pack/cmsis-toolbox/blob/main/docs/progress.md).
 
 8. Create the `cmsis-toolbox` release by setting the tag `<version>` and writing the change log:
 https://github.com/Open-CMSIS-Pack/cmsis-toolbox/releases/new
