@@ -32,11 +32,18 @@ The Quality Metrics for cmsis-toolbox table provides a comprehensive overview of
 
 **Quality Metrics for individual tool:**
 
-| Metric           | URL            | 
-|------------------|----------------|
-| **csolution**    | Nov-2024       |
-| **cbuild**       | Nov-2024       |
-| **cbuild2cmake** | Nov-2024       |
-| **cpackget**     | Nov-2024       |
-| **cbridge**      | Nov-2024       |
-| **vidx2pidx**    | Nov-2024       |
+This section provides **code quality and coverage dashboards** for each tool in the **Open-CMSIS-Pack/cmsis-toolbox** ecosystem.  
+Each link points to the respective dashboard on **Codecov** or **Qlty.sh**, showing test coverage, code health, and maintainability insights.
+
+| **Tool** | **Quality Dashboard** |
+|-----------|------------------------|
+| **cbuildgen** | [View Metrics](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fbuildmgr) |
+| **csolution** | [View Metrics](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fprojmgr) |
+| **packchk** | [View Metrics](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fpackchk) |
+| **svdconv** | [View Metrics](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fsvdconv) |
+| **cbuild** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cbuild) |
+| **cbuild2cmake** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cbuild2cmake) |
+| **cpackget** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cpackget) |
+| **cbridge** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/generator-bridge) |
+| **vidx2pidx** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/vidx2pidx) |
+
