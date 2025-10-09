@@ -32,8 +32,7 @@ The Quality Metrics for cmsis-toolbox table provides a comprehensive overview of
 
 **Quality Metrics for individual tool:**
 
-This section provides **code quality and coverage dashboards** for each tool in the **Open-CMSIS-Pack/cmsis-toolbox** ecosystem.  
-Each link points to the respective dashboard on **Codecov** or **Qlty.sh**, showing test coverage, code health, and maintainability insights.
+This section provides **code quality and coverage dashboards** for each tool in the **Open-CMSIS-Pack/cmsis-toolbox** ecosystem. Each link points to the respective dashboard on **Codecov** or **Qlty.sh**, showing test coverage, code health, and maintainability insights.
 
 | **Tool** | **Quality Dashboard** |
 |-----------|------------------------|
