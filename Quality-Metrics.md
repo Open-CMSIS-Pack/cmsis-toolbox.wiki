@@ -36,13 +36,14 @@ This section provides **code quality and coverage dashboards** for each tool in 
 
 | **Tool** | **Quality Dashboard** |
 |-----------|------------------------|
+| **cbridge** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/generator-bridge) |
+| **cbuild** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cbuild) |
+| **cbuild2cmake** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cbuild2cmake) |
 | **cbuildgen** | [View Metrics](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fbuildmgr) |
+| **cpackget** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cpackget) |
 | **csolution** | [View Metrics](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fprojmgr) |
 | **packchk** | [View Metrics](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fpackchk) |
 | **svdconv** | [View Metrics](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fsvdconv) |
-| **cbuild** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cbuild) |
-| **cbuild2cmake** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cbuild2cmake) |
-| **cpackget** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/cpackget) |
-| **cbridge** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/generator-bridge) |
 | **vidx2pidx** | [View Metrics](https://qlty.sh/gh/Open-CMSIS-Pack/projects/vidx2pidx) |
+
 
