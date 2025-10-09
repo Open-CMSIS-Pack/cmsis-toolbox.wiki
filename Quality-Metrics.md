@@ -25,6 +25,18 @@ The Quality Metrics for cmsis-toolbox table provides a comprehensive overview of
 | **Blocker Issues Closed**      | Nov-2024       | 0           | Blockers resolved this month.            |
 | **Regression Issues Raised**   | Nov-2024       | 0           | New regressions reported this month.     |
 | **Regression Issues Closed**   | Nov-2024       | 0           | Regressions resolved this month.         |
-| **Security Score**             | Nov-2024       | [6.3/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/cmsis-toolbox) | Security assessment rating. |
+| **Security Score**             | Nov-2024       | [6.9/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/cmsis-toolbox) | Security assessment rating. |
 | **Severe Open Vulnerabilities**| Nov-2024       | [0](https://github.com/Open-CMSIS-Pack/cmsis-toolbox/security/code-scanning) | Total critical vulnerabilities remaining.|
 
+***
+
+**Quality Metrics for individual tool:**
+
+| Metric           | URL            | 
+|------------------|----------------|
+| **csolution**    | Nov-2024       |
+| **cbuild**       | Nov-2024       |
+| **cbuild2cmake** | Nov-2024       |
+| **cpackget**     | Nov-2024       |
+| **cbridge**      | Nov-2024       |
+| **vidx2pidx**    | Nov-2024       |
