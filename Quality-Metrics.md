@@ -20,13 +20,13 @@ The Quality Metrics for cmsis-toolbox table provides a comprehensive overview of
 
 | Metric                         | Month          | Value       | Notes/Comments                           |
 |--------------------------------|----------------|-------------|------------------------------------------|
-| **Code Coverage (%)**          | Nov-2024       | NA | Not applicable as there is no code involved |
-| **Blocker Issues Raised**      | Nov-2024       | 0           | Blockers reported this month.            |
-| **Blocker Issues Closed**      | Nov-2024       | 0           | Blockers resolved this month.            |
-| **Regression Issues Raised**   | Nov-2024       | 0           | New regressions reported this month.     |
-| **Regression Issues Closed**   | Nov-2024       | 0           | Regressions resolved this month.         |
-| **Security Score**             | Nov-2024       | [6.9/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/cmsis-toolbox) | Security assessment rating. |
-| **Severe Open Vulnerabilities**| Nov-2024       | [0](https://github.com/Open-CMSIS-Pack/cmsis-toolbox/security/code-scanning) | Total critical vulnerabilities remaining.|
+| **Code Coverage (%)**          | Oct-2025       | NA | Not applicable as there is no code involved |
+| **Blocker Issues Raised**      | Oct-2025       | 0           | Blockers reported this month.            |
+| **Blocker Issues Closed**      | Oct-2025       | 0           | Blockers resolved this month.            |
+| **Regression Issues Raised**   | Oct-2025       | 0           | New regressions reported this month.     |
+| **Regression Issues Closed**   | Oct-2025       | 0           | Regressions resolved this month.         |
+| **Security Score**             | Oct-2025       | [6.9/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/cmsis-toolbox) | Security assessment rating. |
+| **Severe Open Vulnerabilities**| Oct-2025       | [0](https://github.com/Open-CMSIS-Pack/cmsis-toolbox/security/code-scanning) | Total critical vulnerabilities remaining.|
 
 ***
 
