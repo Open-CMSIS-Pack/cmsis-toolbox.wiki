@@ -1,6 +1,8 @@
 This is the sequence of steps to be followed for creating a new version of the CMSIS-Toolbox:
 
-1. Create the `cbuild` release by setting the tag `v<version>` and writing the change log:
+1. Create the `cbuild` release:
+- Ensure the [copyright year](https://github.com/Open-CMSIS-Pack/cbuild/blob/51b661bdbd944d668b0ba60fca3a700a9e3ebe93/cmd/cbuild/version.go#L11) is up-to-date.
+- Set the tag `v<version>` and write the change log:
 https://github.com/Open-CMSIS-Pack/cbuild/releases/new
 
 2. If needed, create the `debug-adapter-registry`:
@@ -18,8 +20,8 @@ https://github.com/Open-CMSIS-Pack/devtools/releases/new
 
 6. Update `buildmgr` sources (create a PR and get it reviewed and approved):
 - Update `cpackget_version`, `cbuild2cmake_version`, `cbuild_version`, `csolution_version`, `cbridge_version` in the [create_installer](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/buildmgr/cbuildgen/installer/create_installer.sh) and [make_deb](https://github.com/Open-CMSIS-Pack/devtools/tree/main/tools/buildmgr/cbuildgen/installer/make_deb) scripts.
-
 - Update `Revision History` in [doxygen sources](https://github.com/Open-CMSIS-Pack/devtools/blob/main/tools/buildmgr/docs/doxygen/Build/src/General.txt).
+- Ensure the copyright year of each updated tool is also up-to-date.
 
 7. Create the `buildmgr` release by setting the tag `tools/buildmgr/<version>` and writing the change log:
 https://github.com/Open-CMSIS-Pack/devtools/releases/new
